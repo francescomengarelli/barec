@@ -1,0 +1,11 @@
+fn main() -> int {
+    ret 0
+
+fn main() -> int {
+    ret 0
+}
+}
+
+fn main() -> int {
+    ret 0
+}

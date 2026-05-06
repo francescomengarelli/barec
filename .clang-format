@@ -1,0 +1,32 @@
+Language: C
+BasedOnStyle: LLVM
+
+# --- Spacing & Limits (Focus) ---
+ColumnLimit: 90               # Prevents horizontal eye-tracking fatigue
+IndentWidth: 4                # 4 spaces makes block depth immediately obvious
+TabWidth: 4
+UseTab: Never
+
+# --- Braces & Control Flow (Predictability) ---
+BreakBeforeBraces: Attach     # Keeps braces with their control statements (less vertical noise)
+AllowShortBlocksOnASingleLine: false
+AllowShortFunctionsOnASingleLine: false
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AllowShortCaseLabelsOnASingleLine: false
+
+# --- Alignment (Tabular reading, reduces clutter) ---
+AlignConsecutiveAssignments: true   # Lines up '='
+AlignConsecutiveDeclarations: true  # Lines up variable names
+AlignConsecutiveMacros: true        # Lines up macro definitions
+AlignOperands: Align                # Lines up multiline math/logic
+AlignTrailingComments: true         # Keeps inline comments locked to a grid
+
+# --- Pointers & Casting (Clarity) ---
+PointerAlignment: Right       # char *ptr (standard C style, associates * with the variable)
+SpaceAfterCStyleCast: true    # (int) x -> Adds breathing room after casts
+SpaceBeforeAssignmentOperators: true
+SpaceBeforeParens: ControlStatements
+SpacesInParentheses: false
+SpacesInSquareBrackets: false
+...
